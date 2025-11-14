@@ -1,0 +1,22 @@
+{
+  "dataset_name": "example/dataset",
+  "smiles_column": "SMILES",
+  "property_column": "property",
+  "train_split": "train",
+  "val_split": "validation",
+  "model_name": "bert-base-uncased",
+  "num_properties": 1,
+  "freeze_backbone": false,
+  "batch_size": 32,
+  "num_epochs": 10,
+  "learning_rate": 2e-5,
+  "max_length": 512,
+  "warmup_steps": 100,
+  "dropout": 0.1,
+  "output_dir": "./checkpoints",
+  "save_steps": 1000,
+  "use_wandb": false,
+  "wandb_project": "smiles-property-prediction",
+  "seed": 42
+}
+
